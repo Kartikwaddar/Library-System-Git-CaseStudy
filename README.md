@@ -24,3 +24,7 @@ as part of the Git and GitHub subject.
 
 ## Team Size
 4 Members
+
+## Development Status
+
+Book and Issue Management modules are maintained in separate feature branches.
