@@ -24,3 +24,7 @@ as part of the Git and GitHub subject.
 
 ## Team Size
 4 Members
+
+## Development Status
+
+Issue module is maintained by the Issue Management team.
