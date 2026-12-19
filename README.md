@@ -27,4 +27,4 @@ as part of the Git and GitHub subject.
 
 ## Development Status
 
-Issue module is maintained by the Issue Management team.
+Book and Issue Management modules are maintained in separate feature branches.
