@@ -27,7 +27,7 @@ as part of the Git and GitHub subject.
 ## Team Members 
 1.Kartik Ishwar Waddar
 2.Jyothirmayi V J 
-3.
+3.Kunigiri Harshitha
 4.
 
 ## Development Status
