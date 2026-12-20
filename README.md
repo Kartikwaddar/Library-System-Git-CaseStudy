@@ -26,7 +26,7 @@ as part of the Git and GitHub subject.
 4 Members
 ## Team Members 
 1.Kartik Ishwar Waddar
-2.
+2.Jyothirmayi V J 
 3.
 4.
 
