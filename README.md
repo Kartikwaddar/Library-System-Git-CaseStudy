@@ -24,6 +24,11 @@ as part of the Git and GitHub subject.
 
 ## Team Size
 4 Members
+## Team Members 
+1.Kartik Ishwar Waddar
+2.
+3.
+4.
 
 ## Development Status
 
